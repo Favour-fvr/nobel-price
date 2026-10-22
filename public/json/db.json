@@ -1,0 +1,562 @@
+{
+  "site": {
+    "id": "marie-curie-nobel-biography",
+    "title": "Marie Curie Nobel Biography",
+    "subject": "Marie Curie",
+    "description": "A biography website about Marie Curie's life, education, scientific work, Nobel Prizes, struggles, honors, books, images, and research sources.",
+    "language": "en-US",
+    "version": "1.0.0"
+  },
+  "hero": {
+    "brand": {
+      "fullName": "Marie Curie",
+      "nameLines": ["Marie", "Curie"],
+      "subtitle": "Nobel Biography",
+      "logo": "favicon.svg",
+      "logoAlt": "Marie Curie biography logo"
+    },
+    "titleLines": ["MARIE", "CURIE"],
+    "lifeDates": {
+      "born": {
+        "date": "7 November 1867",
+        "place": "Warsaw, Poland"
+      },
+      "died": {
+        "date": "4 July 1934",
+        "place": "Sallanches, France"
+      }
+    },
+    "images": [
+      { "key": "MarieCurie3", "scale": 1.58, "x": 2, "y": 10, "desktopY": 26, "tabletY": 19, "mobileY": 6.7, "mobileX": 0, "mobileScale": 0.92 },
+      { "key": "MarieCurie4", "scale": 1.08, "x": 2, "y": -2, "desktopY": 0, "tabletY": 0, "mobileY": 0.45, "mobileX": 0, "mobileScale": 1.03 },
+      { "key": "MarieCurie5", "scale": 1.22, "x": 2, "y": 10, "desktopY": 12.5, "tabletY": 10, "mobileY": 3.5, "mobileX": -0.15, "mobileScale": 1.02 },
+      { "key": "MarieCurie1", "scale": 1, "x": 2, "y": 3, "desktopY": 1, "tabletY": 0.8, "mobileY": 0.25, "mobileX": 0, "mobileScale": 1.15 },
+      { "key": "MarieCurie7", "scale": 1.16, "x": 2, "y": -5, "desktopY": 2.4, "tabletY": 1.8, "mobileY": 0.65, "mobileX": -0.2, "mobileScale": 1.06 }
+    ],
+    "menu": [
+      { "label": "Home", "target": "home" },
+      { "label": "Biography", "target": "biography" },
+      { "label": "Education & Career", "target": "education-career" },
+      { "label": "Struggles", "target": "struggles" },
+      { "label": "Research & Nobel Prize Work", "target": "research" },
+      { "label": "Award & Honors", "target": "awards" },
+      { "label": "Gallery", "target": "gallery" },
+      { "label": "Selected Works", "target": "books" },
+      { "label": "References", "target": "references" },
+      { "label": "Site Map", "target": "site-map" }
+    ]
+  },
+  "biography": {
+    "kicker": "About Marie Curie",
+    "title": "The Biography of Marie Curie",
+    "image": "MarieCurie8",
+    "paragraphs": [
+      "Marie Curie was a Polish-born physicist and chemist whose work changed the scientific understanding of radioactivity. Born Maria Sklodowska in Warsaw in 1867, she moved to Paris to study at the Sorbonne, where her determination and brilliance carried her into research that few people had imagined possible.",
+      "Working with Pierre Curie, she discovered polonium and radium, opening a new field of science and earning the Nobel Prize in Physics in 1903. In 1911, she received a second Nobel Prize, this time in Chemistry, becoming the first person to win Nobel Prizes in two scientific fields.",
+      "Her life was marked by persistence, sacrifice, and an intense devotion to discovery. Curie's research shaped modern medicine, physics, and chemistry, while her example continues to stand for courage in science.",
+      "Before she became famous, Curie faced poverty, political restriction, and limited educational opportunities for women. She worked as a governess, studied secretly through the Flying University, and saved money so she could eventually join her sister in France.",
+      "In Paris, she lived simply and studied intensely, earning degrees in physics and mathematics. Her research on uranium rays led her to prove that radioactivity was an atomic property, and her work with pitchblende revealed that unknown elements were hidden inside it.",
+      "After Pierre Curie's sudden death in 1906, she continued their work, became the first woman professor at the University of Paris, raised her daughters, and built a scientific legacy through teaching, research, public service, and the Curie Institute.",
+      "During World War I, she helped bring X-ray technology to battlefield medicine by organizing mobile radiology units, training staff, and using science directly to save lives. Her final years were shaped by continued research and by the health damage caused by long exposure to radiation."
+    ],
+    "personalDetails": [
+      { "label": "Full Name", "value": "Maria Salomea Sklodowska-Curie" },
+      { "label": "Known As", "value": "Marie Curie" },
+      { "label": "Born", "value": "7 November 1867, Warsaw" },
+      { "label": "Died", "value": "4 July 1934, Sallanches, France" },
+      { "label": "Nationality", "value": "Polish and French" },
+      { "label": "Fields", "value": "Physics and chemistry" },
+      { "label": "Institutions", "value": "University of Paris, Curie Institute" },
+      { "label": "Spouse", "value": "Pierre Curie" },
+      { "label": "Children", "value": "Irene Joliot-Curie and Eve Curie" },
+      { "label": "Known For", "value": "Radioactivity, polonium, and radium" },
+      { "label": "Nobel Prizes", "value": "Physics 1903 and Chemistry 1911" },
+      { "label": "Death Cause", "value": "Aplastic anemia linked to long radiation exposure" }
+    ],
+    "highlights": [
+      { "year": "1867", "text": "Born Maria Sklodowska in Warsaw under Russian rule." },
+      { "year": "1891", "text": "Moved to Paris to study physics and mathematics at the Sorbonne." },
+      { "year": "1898", "text": "Helped discover polonium and radium with Pierre Curie." },
+      { "year": "1903", "text": "Won the Nobel Prize in Physics with Pierre Curie and Henri Becquerel." },
+      { "year": "1911", "text": "Won the Nobel Prize in Chemistry for radium, polonium, and radium isolation." },
+      { "year": "1914-1918", "text": "Organized mobile X-ray units and trained radiology workers during World War I." }
+    ]
+  },
+  "educationCareer": [
+    {
+      "number": "01",
+      "label": "Education",
+      "years": "1878-1883",
+      "title": "Early Schooling in Warsaw",
+      "place": "Warsaw, Poland",
+      "body": "Marie studied first at J. Sikorska Boarding School, then at the Russian-controlled Government Gymnasium for Girls. She graduated in 1883 with a gold medal, showing the academic discipline that shaped the rest of her life.",
+      "result": "Completed secondary education with highest honors.",
+      "images": {
+        "large": "YoungMarieCurie",
+        "small": "BoardingSchoolWarsaw",
+        "tall": "MarieCurieWarsaw"
+      }
+    },
+    {
+      "number": "02",
+      "label": "Education",
+      "years": "1885-1891",
+      "title": "The Flying University",
+      "place": "Warsaw, Poland",
+      "body": "Women were not allowed into regular universities in Russian-ruled Poland, so Marie studied through the secret Flying University while working as a governess to support her sister Bronya.",
+      "result": "Continued advanced study in science despite formal barriers.",
+      "images": {
+        "large": "FlyingUniversity",
+        "small": "FlyingUniversity2",
+        "tall": "MarieCurieFlyingUniversity"
+      }
+    },
+    {
+      "number": "03",
+      "label": "Education",
+      "years": "1891-1894",
+      "title": "The Sorbonne Years",
+      "place": "Paris, France",
+      "body": "Marie moved to Paris and enrolled at the University of Paris, known as the Sorbonne. She studied physics, mathematics, and chemistry while living very modestly.",
+      "result": "Earned a physics degree in 1893 and a mathematics degree in 1894.",
+      "images": {
+        "large": "MarieCurieSorbonne",
+        "small": "Sorbonne",
+        "tall": "MarieCurieSorbonne2"
+      }
+    },
+    {
+      "number": "04",
+      "label": "Career",
+      "years": "1894-1903",
+      "title": "Research and Discovery",
+      "place": "Paris, France",
+      "body": "Marie began research on magnetic properties of steel, met Pierre Curie, and later investigated uranium rays. Together they discovered polonium and radium, transforming the study of radioactivity.",
+      "result": "Discovered polonium and radium; earned her doctorate and the 1903 Nobel Prize in Physics.",
+      "images": {
+        "large": "mariePierreCurie1",
+        "small": "radium1",
+        "tall": "mariePierreCurie2"
+      }
+    },
+    {
+      "number": "05",
+      "label": "Career",
+      "years": "1906-1918",
+      "title": "Professor, Radium, and War Work",
+      "place": "Paris and wartime France",
+      "body": "After Pierre Curie died, Marie became the first woman professor at the Sorbonne. She later won the 1911 Nobel Prize in Chemistry and organized mobile X-ray units during World War I.",
+      "result": "First woman professor at the Sorbonne; Nobel Prize in Chemistry; wartime radiology work.",
+      "images": {
+        "large": "MarieCurieProfessor2",
+        "small": "MarieCurieProfessor",
+        "tall": "MarieCurieProfessor3"
+      }
+    }
+  ],
+  "struggles": {
+    "kicker": "Struggles",
+    "title": "The Pressure Behind the Discovery",
+    "intro": "Marie Curie reached the center of modern science while carrying political, financial, social, and physical burdens that shaped her resilience.",
+    "items": [
+      {
+        "title": "Oppression in Warsaw",
+        "years": "1867-1883",
+        "preview": "Marie grew up under Russian rule, where Polish learning and culture were restricted.",
+        "detail": "Marie Curie was born in Warsaw when Poland was controlled by Russia. Schools were pressured to teach Russian subjects and suppress Polish culture, language, and history. As a young student, she learned in an environment where curiosity had to survive political control.",
+        "impact": "Her early discipline grew from learning under restriction, not comfort."
+      },
+      {
+        "title": "Poverty and Delay",
+        "years": "1885-1891",
+        "preview": "Financial hardship forced her to postpone university and work as a governess.",
+        "detail": "Marie's family struggled financially after her father lost income and savings. She worked for years as a governess, teaching other people's children while saving money and helping pay for her sister Bronya's medical education before pursuing her own studies.",
+        "impact": "Her education was delayed, but her purpose became sharper."
+      },
+      {
+        "title": "Barriers for Women",
+        "years": "1880s-1891",
+        "preview": "Women had very few routes into advanced science in Poland.",
+        "detail": "Universities in Russian-ruled Poland did not readily admit women, so Marie joined the secret Flying University, an underground school that taught forbidden subjects. Eventually she left home for Paris because the scientific training she wanted was blocked in her own country.",
+        "impact": "She crossed borders because the door at home was closed."
+      },
+      {
+        "title": "Student Hardship",
+        "years": "1891-1894",
+        "preview": "At the Sorbonne, she studied through hunger, cold rooms, and exhaustion.",
+        "detail": "Life in Paris was severe. Marie lived in a small, poorly heated room and often lacked money for food, clothing, and basic needs. She studied for long hours, sometimes becoming weak from hunger and exhaustion, yet still graduated near the top in physics and mathematics.",
+        "impact": "Her academic success came through physical sacrifice."
+      },
+      {
+        "title": "Scientific Prejudice",
+        "years": "1894 onward",
+        "preview": "As a woman scientist, she had to prove work others were quicker to doubt.",
+        "detail": "Even after becoming a serious researcher, Marie faced prejudice because many people believed scientific discovery belonged to men. Her work was questioned or undervalued, and recognition, funding, and professional opportunities came harder than they did for many male colleagues.",
+        "impact": "Her authority was earned repeatedly, in public and in the laboratory."
+      },
+      {
+        "title": "Dangerous Research",
+        "years": "1898-1910",
+        "preview": "She processed radioactive material before radiation safety was understood.",
+        "detail": "Marie spent years studying radium and polonium when the dangers of radiation were not fully known. She worked in poor laboratory conditions, handled radioactive substances directly, and processed tons of ore through exhausting physical labor to isolate tiny amounts of radium.",
+        "impact": "The discoveries were brilliant, but the conditions were brutal."
+      },
+      {
+        "title": "Public Attacks",
+        "years": "1911",
+        "preview": "Fame brought harsh media criticism and unfair judgment of her private life.",
+        "detail": "After becoming famous, Marie faced attacks from newspapers and the public. As a foreign-born woman in France, she became a target of prejudice and personal criticism. The pressure caused emotional strain, but she continued her research and accepted the Nobel Prize in Chemistry.",
+        "impact": "She kept working while public opinion tried to reduce her."
+      },
+      {
+        "title": "Pierre Curie Death",
+        "years": "1906",
+        "preview": "Pierre's sudden death left her grieving and responsible for their work.",
+        "detail": "Pierre Curie died suddenly in 1906 after being struck by a horse-drawn vehicle. Marie lost her husband, research partner, and closest collaborator. She continued their scientific work, raised their two daughters, and became the first woman professor at the Sorbonne.",
+        "impact": "Her grief did not end the work they had begun together."
+      },
+      {
+        "title": "Radiation Illness",
+        "years": "1934",
+        "preview": "Long exposure to radiation gradually damaged her health.",
+        "detail": "Years of exposure to radioactive materials harmed Marie's body. Because radiation risks were not yet understood, she worked without the protection scientists use today. In 1934, she died from aplastic anemia, a disease now linked to long-term radiation exposure.",
+        "impact": "Her life showed both the promise and the cost of a new science."
+      }
+    ]
+  },
+  "research": {
+    "kicker": "Scientific Legacy",
+    "title": "Research & Nobel Prize Work",
+    "intro": "Marie Curie's research transformed radioactivity from a mysterious effect into a new scientific field, linking patient laboratory work with discoveries that changed physics, chemistry, and medicine.",
+    "stats": [
+      { "number": "2", "label": "Nobel Prizes", "sub": "Physics and Chemistry" },
+      { "number": "3", "label": "Major Discoveries", "sub": "Radioactivity, polonium, radium" },
+      { "number": "1898", "label": "Breakthrough Year", "sub": "New elements announced" },
+      { "number": "1911", "label": "Second Nobel", "sub": "Chemistry recognition" }
+    ],
+    "nobelPrizes": [
+      {
+        "year": "1903",
+        "field": "Physics",
+        "shared": "Shared with Pierre Curie and Henri Becquerel",
+        "reason": "For joint research on the radiation phenomena discovered by Henri Becquerel.",
+        "highlight": "First woman to win a Nobel Prize.",
+        "research": "Marie Curie investigated uranium rays after Becquerel observed that uranium salts could expose photographic plates. She measured the strength of the rays with great precision and showed that the emission came from inside the atom itself, not from sunlight, heat, or chemical change.",
+        "process": "Working with Pierre Curie, she tested many minerals and found that pitchblende was far more active than pure uranium. That clue led them toward unknown radioactive elements and helped establish radioactivity as a new scientific field.",
+        "legacy": "The prize recognized the foundation of modern radioactivity research and placed Curie among the central scientists reshaping physics at the beginning of the twentieth century."
+      },
+      {
+        "year": "1911",
+        "field": "Chemistry",
+        "shared": "Solo award",
+        "reason": "For the discovery of radium and polonium, the isolation of radium, and the study of radium compounds.",
+        "highlight": "The only person to win Nobel Prizes in two different sciences.",
+        "research": "After identifying that pitchblende contained substances more radioactive than uranium, Curie separated the ore through repeated chemical treatments. This work led to the announcement of polonium in July 1898 and radium in December 1898.",
+        "process": "To isolate radium, she processed heavy residues for years in difficult laboratory conditions, stirring and crystallizing large batches until she obtained measurable radium salts. The work demanded both chemical discipline and extraordinary patience.",
+        "legacy": "The chemistry prize honored not just discovery, but proof: Curie had isolated radium and studied its compounds closely enough to give the new element a secure place in science."
+      }
+    ],
+    "discoveries": [
+      {
+        "name": "Radioactivity",
+        "year": "1898",
+        "detail": "Curie helped define radioactivity as an atomic property, not simply a chemical reaction.",
+        "impact": "It changed the way scientists understood matter and energy."
+      },
+      {
+        "name": "Polonium",
+        "year": "July 1898",
+        "detail": "Found in pitchblende and named after Poland, the country of Curie's birth.",
+        "impact": "It proved that more than one unknown radioactive element was hidden in the ore."
+      },
+      {
+        "name": "Radium",
+        "year": "December 1898",
+        "detail": "Isolated through years of patient work with tons of pitchblende residue.",
+        "impact": "Radium became central to early radiation research and medical treatment."
+      }
+    ],
+    "methodology": {
+      "title": "Research Methodology",
+      "intro": "Curie's breakthroughs came from exact measurement, chemical separation, and years of repeated laboratory work."
+    },
+    "methods": [
+      {
+        "title": "Electrometer",
+        "text": "Used precise electrical measurements to detect tiny radioactive effects. These careful readings allowed Curie to compare materials by strength of radiation instead of appearance alone."
+      },
+      {
+        "title": "Radiochemistry",
+        "text": "Separated materials by chemistry while tracking radioactivity as the signal. This helped her follow invisible substances through repeated purification and prove that new elements were present."
+      },
+      {
+        "title": "Industrial Scale",
+        "text": "Processed heavy residues in difficult conditions to obtain minute quantities of radium. The work required boiling, stirring, crystallizing, and repeating the process many times over several years."
+      },
+      {
+        "title": "Open Science",
+        "text": "Published methods without patenting them, keeping the work available to other scientists. Curie believed discovery should serve knowledge, medicine, and humanity rather than private ownership."
+      }
+    ]
+  },
+  "awards": {
+    "title": "Awards and Honors",
+    "subject": "Marie Curie",
+    "subtitle": "In recognition of her pioneering research on radioactivity",
+    "nobelPrizes": [
+      {
+        "title": "Nobel Prize in Physics",
+        "year": "1903",
+        "text": "Awarded jointly to Marie Curie, Pierre Curie, and Henri Becquerel for their groundbreaking research on radiation phenomena.",
+        "photoNumber": 31
+      },
+      {
+        "title": "Nobel Prize in Chemistry",
+        "year": "1911",
+        "text": "Recognized for the discovery of radium and polonium, the isolation of radium, and the study of this remarkable element.",
+        "photoNumber": 32
+      }
+    ],
+    "feature": {
+      "photoNumber": 33,
+      "title": "First woman Nobel laureate and the only person awarded Nobel Prizes in two scientific fields.",
+      "text": "Her discoveries reshaped physics, chemistry, medicine, and the scientific understanding of radioactivity."
+    },
+    "honorGroups": [
+      {
+        "group": "Academic Recognition",
+        "items": [
+          { "title": "Doctor of Science, University of Paris", "year": "1903", "photoNumber": 34 },
+          { "title": "Professor, University of Paris", "year": "1906", "photoNumber": 35 }
+        ]
+      },
+      {
+        "group": "International Recognition",
+        "items": [
+          { "title": "Honorary Doctorate, University of Liege", "year": "1911", "photoNumber": 36 },
+          { "title": "Member, Swedish Academy of Sciences", "year": "1911", "photoNumber": 37 }
+        ]
+      },
+      {
+        "group": "Scientific Medals",
+        "items": [
+          { "title": "Davy Medal", "year": "1903", "photoNumber": 38 },
+          { "title": "Matteucci Medal", "year": "1904", "photoNumber": 39 },
+          { "title": "Elliott Cresson Medal", "year": "1909", "photoNumber": 40 }
+        ]
+      }
+    ],
+    "otherHonors": [
+      {
+        "title": "Pioneer of Battlefield Radiology",
+        "year": "1914-1918",
+        "text": "Organized mobile X-ray units and trained radiology workers during World War I.",
+        "photoNumber": 41
+      },
+      {
+        "title": "First Woman Professor at the Sorbonne",
+        "year": "1906",
+        "text": "Succeeded Pierre Curie at the University of Paris and became its first woman professor.",
+        "photoNumber": 42
+      },
+      {
+        "title": "Founder of a Scientific Legacy",
+        "year": "1914 onward",
+        "text": "Helped establish institutions and research traditions connected to radium, radioactivity, and medical science.",
+        "photoNumber": 43
+      }
+    ],
+    "quote": {
+      "text": "I was taught that the way of progress was neither swift nor easy.",
+      "cite": "Marie Curie"
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "intro": "A collection of photographs and memorable moments from the life and legacy of our Nobel Prize winner.",
+    "items": [
+      { "number": 11, "title": "Portrait", "description": "Marie Curie", "imageKey": "photo11" },
+      { "number": 12, "title": "In the Laboratory", "description": "Conducting pioneering research.", "imageKey": "photo12" },
+      { "number": 13, "title": "The Nobel Medal", "description": "The Nobel Prize in Physics, 1903.", "imageKey": "photo13" },
+      { "number": 14, "title": "Nobel Diploma", "description": "The official diploma awarded by the Royal Swedish Academy of Sciences.", "imageKey": "photo14" },
+      { "number": 15, "title": "Receiving the Nobel Prize", "description": "Marie Curie receiving Nobel recognition.", "imageKey": "photo15" },
+      { "number": 16, "title": "With Fellow Scientists", "description": "With leading researchers of her era.", "imageKey": "photo16" },
+      { "number": 17, "title": "At an International Conference", "description": "Marie Curie delivering a speech on radioactivity.", "imageKey": "photo17" },
+      { "number": 18, "title": "Among Nobel Laureates", "description": "With other Nobel Prize laureates.", "imageKey": "photo18" },
+      { "number": 19, "title": "Early Years", "description": "Marie Curie in her childhood.", "imageKey": "photo19" },
+      { "number": 20, "title": "Research Notes", "description": "Pages from laboratory notebooks.", "imageKey": "photo20" },
+      { "number": 21, "title": "The Curie Institute", "description": "The Paris laboratory connected to her research.", "imageKey": "photo21" },
+      { "number": 22, "title": "Honoring Her Legacy", "description": "Memorials preserving Marie Curie's legacy.", "imageKey": "photo22" }
+    ]
+  },
+  "books": {
+    "kicker": "Selected Works",
+    "title": "Selected Works and Books",
+    "intro": "A shelf of books connected to Marie Curie: her scientific writing, her tribute to Pierre, and biographies that carried her story into public memory.",
+    "items": [
+      {
+        "number": "1",
+        "years": "1904",
+        "title": "Research on Radioactive Substances",
+        "author": "Marie Curie",
+        "body": "Curie expanded her doctoral research into a landmark scientific text that documented radioactivity, radium, polonium, and the patient measurements behind her discoveries.",
+        "note": "A foundational record of her early radioactive research.",
+        "imageKey": "bookImage1"
+      },
+      {
+        "number": "2",
+        "years": "1910",
+        "title": "Treatise on Radioactivity",
+        "author": "Marie Curie",
+        "body": "This major two-volume work gathered the emerging science of radioactivity into a rigorous reference for researchers, laboratories, and students.",
+        "note": "One of the defining scientific books of the atomic age.",
+        "imageKey": "bookImage2"
+      },
+      {
+        "number": "3",
+        "years": "1921",
+        "title": "La radiologie et la guerre",
+        "author": "Marie Curie",
+        "body": "This 144-page book details the application of X-rays and radium during World War I. Curie outlines the medical benefits, techniques for producing X-rays, and the setup of mobile radiological vehicles.",
+        "note": "A record of science used directly in wartime medicine.",
+        "imageKey": "bookImage3"
+      },
+      {
+        "number": "4",
+        "years": "1923",
+        "title": "Pierre Curie",
+        "author": "Marie Curie",
+        "body": "Written with restraint and affection, this biography preserves Pierre Curie's scientific ideals, personal character, and shared work with Marie.",
+        "note": "A personal memorial shaped by scientific clarity.",
+        "imageKey": "bookImage4"
+      }
+    ]
+  },
+  "references": {
+    "kicker": "References",
+    "title": "References",
+    "intro": "A research list showing the sources used to build the biography, timeline, research, awards, gallery, and books sections.",
+    "items": [
+      {
+        "section": "Biography",
+        "source": "Nobel Prize",
+        "title": "Marie Curie - Biographical",
+        "note": "Used for Curie's early life, education in Paris, marriage to Pierre Curie, scientific career, and later legacy.",
+        "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/"
+      },
+      {
+        "section": "Research & Nobel Prize Work",
+        "source": "Nobel Prize",
+        "title": "Marie Curie - The Nobel Prize in Physics 1903",
+        "note": "Used for the Physics prize motivation, shared award details, and radiation research background.",
+        "url": "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/"
+      },
+      {
+        "section": "Research & Nobel Prize Work",
+        "source": "Nobel Prize",
+        "title": "Marie Curie - The Nobel Prize in Chemistry 1911",
+        "note": "Used for the Chemistry prize motivation, discovery of radium and polonium, and isolation of radium.",
+        "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/facts/"
+      },
+      {
+        "section": "Research Methodology",
+        "source": "Nobel Prize",
+        "title": "Nobel Lecture: Radium and the New Concepts in Chemistry",
+        "note": "Used for Curie's explanation of radium, radioactive substances, and how the research changed chemistry.",
+        "url": "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/lecture/"
+      },
+      {
+        "section": "Research & Nobel Prize Work",
+        "source": "American Institute of Physics",
+        "title": "Marie Curie and the Science of Radioactivity",
+        "note": "Used for the research process, measurements, pitchblende work, and development of radioactivity as a field.",
+        "url": "https://history.aip.org/exhibits/curie/"
+      },
+      {
+        "section": "Struggles",
+        "source": "National Museum of Nuclear Science & History",
+        "title": "Marie Curie Profile",
+        "note": "Used for challenges in Curie's life, scientific persistence, World War I service, and public legacy.",
+        "url": "https://ahf.nuclearmuseum.org/ahf/profile/marie-curie/"
+      },
+      {
+        "section": "Education & Career",
+        "source": "Encyclopaedia Britannica",
+        "title": "Marie Curie Biography",
+        "note": "Used to cross-check major dates, Warsaw childhood, Sorbonne studies, teaching, discoveries, and career milestones.",
+        "url": "https://www.britannica.com/biography/Marie-Curie"
+      },
+      {
+        "section": "Awards & Honors",
+        "source": "Nobel Prize",
+        "title": "Women Who Changed Science: Marie Curie",
+        "note": "Used for Curie's historical importance as a woman in science and her wider recognition beyond the prize facts.",
+        "url": "https://www.nobelprize.org/stories/women-who-changed-science/marie-curie"
+      },
+      {
+        "section": "Gallery",
+        "source": "Google Images",
+        "title": "Marie Curie Gallery Images",
+        "note": "Used for the image collection shown in the gallery section, including portraits, laboratory scenes, Nobel materials, and legacy photos.",
+        "url": "https://images.google.com/"
+      },
+      {
+        "section": "Selected Works",
+        "source": "Google Images",
+        "title": "Marie Curie Book Cover Images",
+        "note": "Used for the book cover images displayed in the books section.",
+        "url": "https://images.google.com/"
+      }
+    ]
+  },
+  "siteMap": {
+    "kicker": "Contents",
+    "title": "Site Map",
+    "intro": "A simple guide to the main sections of this Marie Curie biography project.",
+    "sections": [
+      {
+        "title": "Opening",
+        "links": [
+          { "label": "Home", "href": "#home" },
+          { "label": "Biography", "href": "#biography" }
+        ]
+      },
+      {
+        "title": "Life and Career",
+        "links": [
+          { "label": "Education & Career", "href": "#education-career" },
+          { "label": "Struggles", "href": "#struggles" }
+        ]
+      },
+      {
+        "title": "Scientific Work",
+        "links": [
+          { "label": "Research & Nobel Prize Work", "href": "#research" },
+          { "label": "Awards and Honors", "href": "#awards" }
+        ]
+      },
+      {
+        "title": "Media and Reading",
+        "links": [
+          { "label": "Gallery", "href": "#gallery" },
+          { "label": "Selected Works", "href": "#books" }
+        ]
+      },
+      {
+        "title": "Project Notes",
+        "links": [
+          { "label": "References", "href": "#references" },
+          { "label": "Site Map", "href": "#site-map" }
+        ]
+      }
+    ]
+  },
+  "ticker": {
+    "items": [
+      "Welcome to the Marie Curie Biography Website",
+      "First woman to win a Nobel Prize",
+      "Nobel Prizes in Physics and Chemistry",
+      "Pioneer of radioactivity research"
+    ]
+  }
+}
